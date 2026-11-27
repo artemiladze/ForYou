@@ -1,0 +1,15 @@
+dist/
+node_modules/
+reference.mp4
+*.mp4
+.qa/
+.tools/
+.publish/
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+QA.md
+REFERENCE_ANALYSIS.md

@@ -1,0 +1,8 @@
+{
+  "name": "for-you-digital-lilies",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A procedural terminal ASCII bouquet on a fixed character grid. No runtime dependencies.",
+  "scripts": {"start": "node scripts/serve.mjs", "build": "node scripts/build.mjs", "test": "node --test tests/terminal.test.mjs", "check": "node --check src/main.js && node --check src/geometry.js && node --check src/renderer.js"}
+}
